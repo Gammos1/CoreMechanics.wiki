@@ -1,4 +1,6 @@
 # Timers
+[«BACK](https://github.com/Gammos1/CoreMechanics/wiki)
+
 This page is all about the timer feature.
 
 **Countdowns**
